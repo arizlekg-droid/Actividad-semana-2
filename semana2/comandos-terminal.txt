@@ -1,0 +1,15 @@
+mkdir semana2
+cd semana2
+dir
+type nule > preguntas-semana2.txt
+type nule > comandos-terminal.txt
+type nule > reflexion-semana2.txt
+git init 
+git status
+git checkout -b ary
+git add semana2
+git commit -m "Actividades de la segunda semana"
+git remote add origin https://github.com/arizlekg-droid/Actividad-semana-2.git
+git push -u origin ary
+
+Nota: Realicé el trabajo en la terminal cmd
